@@ -1,0 +1,5 @@
+********** ASIR SYSTEM MANAGER **********
+
+Este archivo es de prueba de ASIR System Manager.
+En este archivo se recogeran las operaciones
+de copia y gestión de archivos durante el proyecto.
