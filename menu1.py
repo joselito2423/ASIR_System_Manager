@@ -172,4 +172,4 @@ def mostrar_menu():
             print("\nError: opción no válida")
             
         # Esperamos antes de mostrar el menú
-        input("\nPulse Enter para volver al menu principal...")
+        input("\nPulse Enter para continuar...")
